@@ -6,6 +6,7 @@ class TaskSerializer(serializers.ModelSerializer):
     class Meta:
         model = Task
         fields = "__all__"
+        read_only_fields = ("owner",) # Make owner read-only
 
 class UserSerializer(serializers.ModelSerializer):
     class Meta:
